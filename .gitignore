@@ -1,0 +1,6 @@
+# Rapports générés (propres à chaque analyse)
+rapports/
+
+# Fichiers temporaires de Python
+__pycache__/
+*.pyc
